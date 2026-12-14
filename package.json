@@ -20,12 +20,12 @@
     "check": "npm run typecheck && npm run lint && npm run test"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "^5.2.0",
-    "@fontsource-variable/space-grotesk": "^5.2.0",
-    "d3-geo": "^3.1.1",
-    "maxmind": "^5.0.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "d3-geo": "^3.1.2",
+    "maxmind": "^5.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "topojson-client": "^3.1.0",
     "world-atlas": "^2.0.2"
   },
@@ -34,7 +34,7 @@
     "@types/d3-geo": "^3.1.0",
     "@types/geojson": "^7946.0.16",
     "@types/node": "^22.15.0",
-    "@types/react": "^19.2.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.0",
     "@types/topojson-client": "^3.1.5",
     "@types/topojson-specification": "^1.0.5",
