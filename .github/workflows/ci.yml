@@ -412,6 +412,9 @@ jobs:
         if: steps.gate.outputs.deploy == 'true'
         uses: cloudflare/wrangler-action@v4
         with:
+          # Without this the action installs whatever 4.x is newest at that moment.
+          # Dependabot does not track it: raise it by hand.
+          wranglerVersion: '4.176.2'
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy demo-dist --project-name=${{ env.PAGES_PROJECT }} --branch=master
