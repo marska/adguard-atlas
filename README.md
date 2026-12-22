@@ -97,6 +97,11 @@ Environment variables only.
 | `GEOIP_DB` | path of the GeoIP database (`.mmdb`) | the bundled one |
 | `LOG_LEVEL` | `debug`, `info`, `warn`, `error` | `info` |
 
+Approximate coordinates are enough for `HOME_LAT` and `HOME_LON`: two decimal places
+(about 1 km) look the same on a world map. They are sent to every browser that opens
+the page, and exact ones can point at your house, so replace them before posting your
+configuration, logs or screenshots in public.
+
 Domains and device names are never logged at the default level; `LOG_LEVEL=debug`
 prints them.
 
