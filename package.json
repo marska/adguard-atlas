@@ -1,12 +1,12 @@
 {
   "name": "adguard-atlas",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "A self-hosted world map of your network's DNS queries, live, from AdGuard Home's query log.",
   "license": "GPL-3.0-only",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.18"
   },
   "scripts": {
     "build": "npm run build:web && npm run build:server",
