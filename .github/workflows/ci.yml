@@ -276,7 +276,7 @@ jobs:
       # database are produced once on the runner — so arm64 costs almost nothing.
       - name: Set up QEMU for the arm64 runtime layer
         if: steps.gate.outputs.publish == 'true'
-        uses: docker/setup-qemu-action@v3
+        uses: docker/setup-qemu-action@v4
 
       - name: Build and push
         if: steps.gate.outputs.publish == 'true'
@@ -410,7 +410,7 @@ jobs:
 
       - name: Deploy to Cloudflare Pages
         if: steps.gate.outputs.deploy == 'true'
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

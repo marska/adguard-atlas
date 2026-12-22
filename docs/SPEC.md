@@ -202,7 +202,9 @@ Same shape as [certificate-inspector](https://github.com/marska/certificate-insp
   workflow's own token — no registry credentials are stored. Tags: semver from `v*.*.*` tags, `latest`
   for the newest release only, `edge` for the tip of `master`, short SHA.
 - Branches `master` and `dev`; Dependabot (npm, actions, docker) targets `dev`.
-- Weekly scheduled rebuild without cache to pick up base-image patches.
+- The runtime stage runs `apk upgrade`, so a fixed Alpine package does not wait for the
+  Node base image to be rebuilt. Weekly scheduled rebuild without cache to pick up
+  patches in both.
 - `docker-compose.yml` in the repository as the reference deployment.
 - Licence: GPL-3.0.
 
