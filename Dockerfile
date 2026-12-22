@@ -79,6 +79,9 @@ RUN set -eu; \
 
 # --- runtime ------------------------------------------------------------------------
 FROM node:${NODE_VERSION}-alpine AS runtime
+# Alpine publishes package fixes before the Node image is rebuilt on top of them; without
+# this a fixed CVE stays in the image, and fails the scan, until that rebuild happens.
+RUN apk upgrade --no-cache
 # The image needs node and nothing else: no package manager, no shell tooling to keep patched.
 RUN rm -rf /usr/local/lib/node_modules /usr/local/bin/npm /usr/local/bin/npx \
            /usr/local/bin/corepack /usr/local/bin/yarn /usr/local/bin/yarnpkg /opt/yarn-* /root/.npm /tmp/*
